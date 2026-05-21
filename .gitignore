@@ -1,0 +1,10 @@
+.next/
+node_modules/
+.env
+.env.local
+.env*.local
+*.key
+*.pem
+out/
+build/
+.DS_Store
